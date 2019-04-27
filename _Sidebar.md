@@ -1,7 +1,7 @@
 ** Wiki **
 
 *[HOME](www.google.com)
-*[Installation] (need window 10)
+*[Installation] 
 
 **Getting started now **
-*[Need software](VB code)
+*[Need software]
