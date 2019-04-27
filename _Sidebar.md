@@ -1,7 +1,7 @@
-** Wiki **
+**Wiki**
 
-*[HOME](www.google.com)
-*[Installation] 
+* [HOME](www.google.com)
+* [Installation](www.google.com) 
 
-**Getting started now **
-*[Need software]
+**Getting started now**
+* [Need software](www.google.com)
